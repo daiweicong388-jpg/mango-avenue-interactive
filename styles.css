@@ -75,19 +75,19 @@ body.night .paper-grain {
   top: 0;
   z-index: 10;
   display: grid;
-  grid-template-columns: 220px 1fr auto;
-  gap: 18px;
+  grid-template-columns: 158px 1fr auto;
+  gap: 14px;
   align-items: center;
-  padding: 14px clamp(14px, 4vw, 44px);
-  border-bottom: 3px solid var(--line);
+  padding: 8px clamp(12px, 3vw, 32px);
+  border-bottom: 2px solid var(--line);
   background: color-mix(in srgb, var(--paper) 88%, transparent);
   backdrop-filter: blur(12px);
 }
 
 .brand {
   display: block;
-  width: 210px;
-  height: 82px;
+  width: 150px;
+  height: 58px;
   overflow: hidden;
   border: 0;
   border-radius: 0;
@@ -105,7 +105,7 @@ body.night .paper-grain {
 .nav {
   display: flex;
   justify-content: center;
-  gap: 8px;
+  gap: 7px;
   flex-wrap: wrap;
 }
 
@@ -116,13 +116,14 @@ body.night .paper-grain {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 40px;
-  border: 3px solid var(--line);
+  min-height: 34px;
+  border: 2px solid var(--line);
   border-radius: 999px;
-  padding: 8px 14px;
+  padding: 5px 11px;
   text-decoration: none;
   background: var(--paper);
-  box-shadow: 4px 4px 0 var(--line);
+  box-shadow: 3px 3px 0 var(--line);
+  font-size: 15px;
   cursor: pointer;
   transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
 }
@@ -132,17 +133,17 @@ body.night .paper-grain {
 .mode-toggle:hover,
 .action-row button:hover {
   transform: translate(2px, 2px);
-  box-shadow: 2px 2px 0 var(--line);
+  box-shadow: 1px 1px 0 var(--line);
   background: var(--mango);
 }
 
 .mode-toggle {
-  gap: 8px;
+  gap: 7px;
 }
 
 .mode-toggle b {
-  width: 42px;
-  height: 22px;
+  width: 36px;
+  height: 19px;
   border: 2px solid var(--line);
   border-radius: 999px;
   background: var(--mango);
@@ -154,8 +155,8 @@ body.night .paper-grain {
   position: absolute;
   top: 3px;
   left: 3px;
-  width: 12px;
-  height: 12px;
+  width: 9px;
+  height: 9px;
   border: 2px solid var(--line);
   border-radius: 50%;
   background: var(--paper);
@@ -163,11 +164,11 @@ body.night .paper-grain {
 }
 
 body.night .mode-toggle b::after {
-  transform: translateX(18px);
+  transform: translateX(17px);
 }
 
 main {
-  padding: clamp(18px, 4vw, 42px);
+  padding: clamp(12px, 2.6vw, 28px);
 }
 
 .view {
@@ -180,14 +181,14 @@ main {
 }
 
 .hero-copy {
-  max-width: 980px;
-  margin: 0 auto 18px;
+  max-width: 780px;
+  margin: 0 auto 12px;
   text-align: center;
 }
 
 .eyebrow {
-  margin: 0 0 7px;
-  font-size: clamp(15px, 2vw, 20px);
+  margin: 0 0 4px;
+  font-size: clamp(13px, 1.45vw, 17px);
   font-family: Georgia, "Times New Roman", serif;
   font-style: italic;
   color: color-mix(in srgb, var(--ink) 72%, var(--mango-deep));
@@ -202,22 +203,22 @@ h2 {
 }
 
 h1 {
-  font-size: clamp(46px, 8vw, 104px);
-  text-shadow: 5px 5px 0 rgba(255, 217, 30, 0.46);
+  font-size: clamp(34px, 5.6vw, 74px);
+  text-shadow: 4px 4px 0 rgba(255, 217, 30, 0.46);
 }
 
 h2 {
-  font-size: clamp(42px, 7vw, 92px);
+  font-size: clamp(36px, 5.8vw, 72px);
 }
 
 .map-stage {
   position: relative;
-  width: min(1180px, 100%);
+  width: min(980px, 100%);
   margin: 0 auto;
-  border: 4px solid var(--line);
+  border: 3px solid var(--line);
   border-radius: 44% 56% 46% 54% / 13% 17% 14% 18%;
   background: #fff;
-  box-shadow: 12px 14px 0 var(--line);
+  box-shadow: 8px 10px 0 var(--line);
   overflow: hidden;
   aspect-ratio: 16 / 10;
 }
@@ -232,7 +233,7 @@ body.night .map-stage {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  padding: 6px 18px 10px;
+  padding: 5px 14px 9px;
   filter: saturate(1.18) contrast(1.08);
   transition: opacity 220ms ease, filter 220ms ease;
 }
@@ -743,8 +744,8 @@ body.night .map-stage::before {
   }
 
   .brand {
-    width: min(230px, 68vw);
-    height: 92px;
+    width: min(170px, 58vw);
+    height: 68px;
   }
 
   .nav {
@@ -752,7 +753,7 @@ body.night .map-stage::before {
   }
 
   .map-stage {
-    aspect-ratio: 1 / 1.1;
+    aspect-ratio: 1 / 1;
     border-radius: 24px;
   }
 
