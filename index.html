@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>芒果大街</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sky" aria-hidden="true">
+      <span class="cloud cloud-a"></span>
+      <span class="cloud cloud-b"></span>
+      <span class="sun"></span>
+    </div>
+
+    <main class="app-shell">
+      <header class="street-header">
+        <div>
+          <p class="kicker">Mango Avenue</p>
+          <h1>芒果大街</h1>
+        </div>
+        <nav class="quick-nav" aria-label="店铺快速导航">
+          <button data-jump="shouzhong">守中堂</button>
+          <button data-jump="arcade">电玩城</button>
+          <button data-jump="school">学校</button>
+          <button data-jump="tea">芒果</button>
+        </nav>
+      </header>
+
+      <section class="street-wrap" aria-label="可互动街道">
+        <button class="scroll-btn left" aria-label="向左逛" data-scroll="-520">‹</button>
+        <div class="street realistic" id="street" tabindex="0">
+          <div class="string-lights" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+
+          <article class="shop herb" id="shouzhong" tabindex="0" role="button" data-shop="shouzhong" data-label="守中堂" aria-label="进入守中堂">
+            <div class="roof"></div>
+            <div class="sign vertical">守中堂</div>
+            <div class="shop-face">
+              <div class="lanterns"><span></span><span></span></div>
+              <div class="window apothecary">
+                <b></b><b></b><b></b><b></b>
+              </div>
+              <div class="door herbal-door">
+                <span class="seal">中</span>
+              </div>
+              <div class="counter jars"><span></span><span></span><span></span></div>
+            </div>
+          </article>
+
+          <article class="shop arcade" id="arcade" tabindex="0" role="button" data-shop="arcade" data-label="电玩城 · 网咖" aria-label="进入电玩城和网咖">
+            <div class="neon-rim"></div>
+            <div class="marquee">电玩城 · 网咖</div>
+            <div class="shop-face">
+              <div class="screen-grid">
+                <span>8</span><span>16</span><span>32</span><span>∞</span>
+              </div>
+              <div class="door glass-door">
+                <span></span>
+              </div>
+              <div class="joystick" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <article class="shop school" id="school" tabindex="0" role="button" data-shop="school" data-label="芒果学园" aria-label="进入芒果学园">
+            <div class="flag" aria-hidden="true"></div>
+            <div class="school-sign">芒果学园</div>
+            <div class="shop-face">
+              <div class="clock">7:30</div>
+              <div class="classrooms">
+                <span>幼</span><span>小</span><span>初</span><span>高</span>
+              </div>
+              <div class="door double-door"></div>
+              <div class="chalk-line"></div>
+            </div>
+          </article>
+
+          <article class="shop tea" id="tea" tabindex="0" role="button" data-shop="tea" data-label="芒果奶茶" aria-label="进入芒果奶茶店">
+            <div class="awning"><span></span><span></span><span></span><span></span></div>
+            <div class="bubble-sign">芒果</div>
+            <div class="shop-face">
+              <div class="cup-display">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="door mango-door"></div>
+              <div class="fruit-crate"><i></i><i></i><i></i><i></i></div>
+            </div>
+          </article>
+
+          <article class="shop books" tabindex="0" role="button" data-shop="books" data-label="时光书店" aria-label="进入晚灯书局">
+            <div class="book-sign">晚灯书局</div>
+            <div class="shop-face">
+              <div class="shelves"><span></span><span></span><span></span></div>
+              <div class="door book-door"></div>
+              <div class="reading-cat" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <article class="shop flower" tabindex="0" role="button" data-shop="flower" data-label="花间集" aria-label="进入春屿花铺">
+            <div class="flower-sign">春屿花铺</div>
+            <div class="shop-face">
+              <div class="flower-window"><span></span><span></span><span></span></div>
+              <div class="door vine-door"></div>
+              <div class="pots"><i></i><i></i><i></i></div>
+            </div>
+          </article>
+
+          <article class="shop photo" tabindex="0" role="button" data-shop="photo" data-label="光影纪" aria-label="进入慢闪照相馆">
+            <div class="photo-sign">慢闪照相馆</div>
+            <div class="shop-face">
+              <div class="lens"></div>
+              <div class="photo-strips"><span></span><span></span></div>
+              <div class="door photo-door"></div>
+            </div>
+          </article>
+
+          <article class="shop bakery" tabindex="0" role="button" data-shop="bakery" data-label="麦香烘焙" aria-label="进入三点半面包房">
+            <div class="bakery-sign">三点半面包房</div>
+            <div class="shop-face">
+              <div class="oven"></div>
+              <div class="bread-case"><span></span><span></span><span></span></div>
+              <div class="door bakery-door"></div>
+            </div>
+          </article>
+
+          <article class="shop station" tabindex="0" role="button" data-shop="station" data-label="社区驿站" aria-label="进入街角驿站">
+            <div class="station-sign">街角驿站</div>
+            <div class="shop-face">
+              <div class="mailboxes"><span></span><span></span><span></span><span></span></div>
+              <div class="door station-door"></div>
+              <div class="notice-board"></div>
+            </div>
+          </article>
+
+          <div class="road" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <button class="scroll-btn right" aria-label="向右逛" data-scroll="520">›</button>
+      </section>
+
+      <aside class="street-status" aria-live="polite">
+        <span id="statusTitle">傍晚营业中</span>
+        <strong id="statusText">点击任意门店，看看芒果大街今天发生什么。</strong>
+      </aside>
+    </main>
+
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+        <p class="modal-tag" id="modalTag"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalCopy"></p>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
